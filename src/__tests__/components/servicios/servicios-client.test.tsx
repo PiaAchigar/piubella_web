@@ -5,7 +5,7 @@ import type { WorkerCombo, WorkerDepilationPack, WorkerPromotion } from '@/lib/w
 
 const combo: WorkerCombo = {
   id: 'c1', name: 'Combo Facial', description: null, priceType: 'percentage',
-  validityMonths: null, servicesSubtotal: 100000, finalAmount: 80000, lines: [],
+  servicesSubtotal: 100000, finalAmount: 80000, lines: [],
   kind: 'combo', areaCategoryId: 'a1', areaName: 'Estética',
   clasificaciones: [{ id: 'k1', name: 'Belleza' }],
 }

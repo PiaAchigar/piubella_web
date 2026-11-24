@@ -194,7 +194,6 @@ export interface WorkerCombo {
   description: string | null
   priceType: string | null
   /** La API lo manda, pero la web no muestra el plazo de uso (pedido de Pia, 2026-11-04). */
-  validityMonths?: number | null
   validityWeeks?: number | null
   servicesSubtotal: number
   finalAmount: number

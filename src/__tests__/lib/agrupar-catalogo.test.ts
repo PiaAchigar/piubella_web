@@ -5,7 +5,7 @@ import type { WorkerCombo } from '@/lib/worker-api'
 function combo(over: Partial<WorkerCombo>): WorkerCombo {
   return {
     id: 'c1', name: 'Combo', description: null, priceType: 'percentage',
-    validityMonths: null, servicesSubtotal: 100, finalAmount: 80, lines: [],
+    servicesSubtotal: 100, finalAmount: 80, lines: [],
     kind: 'combo', areaCategoryId: 'a1', areaName: 'Estética', clasificaciones: [],
     ...over,
   }

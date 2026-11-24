@@ -8,7 +8,6 @@ const base: WorkerCombo = {
   name: 'Depilación cuerpo completo',
   description: 'Pack de sesiones para todo el cuerpo',
   priceType: 'fixed',
-  validityMonths: 12,
   servicesSubtotal: 200000,
   finalAmount: 150000,
   lines: [
@@ -63,7 +62,7 @@ describe('ComboCard', () => {
   })
 
   it('no muestra el plazo de uso, aunque esté cargado', () => {
-    render(<ComboCard combo={{ ...base, validityMonths: 12, validityWeeks: 26 }} />)
+    render(<ComboCard combo={{ ...base, validityWeeks: 26 }} />)
     expect(screen.queryByText(/para usarlas/)).toBeNull()
   })
 
