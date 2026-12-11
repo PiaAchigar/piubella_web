@@ -10,15 +10,13 @@ export const metadata: Metadata = {
 
 export default function PrivacidadPage() {
   return (
-    <LegalPageLayout title="Política de Privacidad" updatedAt="31 de julio de 2026">
+    <LegalPageLayout title="Política de Privacidad" updatedAt="11 de diciembre de 2026">
       <section>
         <h2>1. Responsable del tratamiento de datos</h2>
         <p>
           El responsable del tratamiento de los datos personales recabados a través del sitio{' '}
           <a href="https://www.piubellaesteticapilates.com.ar">www.piubellaesteticapilates.com.ar</a>{' '}
-          es Laura Da Ruda (Piu Bella Estética Pilates), CUIT 2720515983 [VERIFICAR: el CUIT
-          tiene 10 dígitos, un CUIT válido tiene 11 — confirmá el número completo], con domicilio
-          en México 1120, El Talar, Provincia de Buenos Aires, Argentina. Podés contactarnos por
+          es Laura Da Ruda (Piu Bella Estética Pilates), CUIT 27-20515983-0, con domicilio en México 1120, El Talar, Provincia de Buenos Aires, Argentina. Podés contactarnos por
           correo a{' '}
           <a href="mailto:info@piubellaesteticapilates.com.ar">
             info@piubellaesteticapilates.com.ar
@@ -38,7 +36,8 @@ export default function PrivacidadPage() {
         <p>
           No solicitamos datos sensibles (salud, ideología, religión, etc.) a través del sitio web.
           Cualquier información de salud relevante para un tratamiento estético se recaba
-          presencialmente y de forma directa con nuestro equipo.
+          presencialmente y de forma directa con nuestro equipo. Si nos contás algo sobre tu salud por
+          chat, queda en esa conversación y lo usamos sólo para responderte.
         </p>
       </section>
 
@@ -68,7 +67,27 @@ export default function PrivacidadPage() {
             Proveedores de infraestructura técnica (hosting, base de datos) que almacenan la
             información en nuestro nombre, bajo confidencialidad.
           </li>
+          <li>
+            <strong>OpenAI</strong>, como proveedor de inteligencia artificial, para ayudarnos a
+            responder consultas (ver el punto siguiente).
+          </li>
         </ul>
+        <h3>Uso de inteligencia artificial</h3>
+        <p>
+          Para responder más rápido, nuestro equipo puede usar una asistente con inteligencia artificial
+          que prepara borradores de respuesta a partir de los últimos mensajes del chat. Una persona
+          revisa cada borrador antes de enviártelo.
+        </p>
+        <p>
+          No le enviamos tu ficha, tus compras ni tus saldos, y ocultamos de forma automática los
+          teléfonos, correos y números de documento que reconocemos en los mensajes. Este proveedor
+          procesa la información fuera de la Argentina, no la usa para entrenar sus modelos y puede
+          conservar registros por hasta 30 días para prevenir abusos.
+        </p>
+        <p>
+          Si preferís que no usemos esta herramienta con tus mensajes, avisanos por el mismo chat o por
+          correo y te atiende una persona.
+        </p>
       </section>
 
       <section>

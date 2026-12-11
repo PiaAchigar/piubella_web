@@ -16,7 +16,7 @@ export default function TerminosPage() {
           Estos Términos y Condiciones regulan el uso del sitio{' '}
           <a href="https://www.piubellaesteticapilates.com.ar">www.piubellaesteticapilates.com.ar</a>{' '}
           y la reserva online de turnos, operado por Laura Da Ruda (Piu Bella Estética Pilates),
-          CUIT 2720515983, con domicilio en México 1120, El Talar, Provincia de Buenos Aires,
+          CUIT 27-20515983-0, con domicilio en México 1120, El Talar, Provincia de Buenos Aires,
           Argentina. Al usar el sitio o reservar un turno, aceptás estas condiciones.
         </p>
       </section>
